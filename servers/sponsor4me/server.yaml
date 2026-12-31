@@ -1,0 +1,15 @@
+name: sponsor4me
+type: remote
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - influencer-marketing
+    - remote
+about:
+  title: Sponsor4Me
+  description: Influencer marketing guides, engagement rate and escrow fee calculators, and brand benchmarks
+  icon: https://sponsor4me.app/icon-512x512.png
+remote:
+  transport_type: streamable-http
+  url: https://sponsor4me.app/api/mcp
